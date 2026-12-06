@@ -68,5 +68,5 @@ For custom engineering projects, product demonstrations, or commercial licensing
 * **Web:** [www.hehtec.de](https://hehtec.de)
 * **Email:** `hehtec.de@gmail.com`
 * **Address:** Heh Tec UG (haftungsbeschränkt), Richard-Sorge-Straße 1, 15745 Wildau, Germany
-* **Commercial Register:** HRB 17410 CB • **Tax Number:** 049/334/05244
+* **Commercial Register:** HRB 17410 CB
 
